@@ -1,0 +1,28 @@
+{
+  "handle": "calm-harbor-perps-454y",
+  "order": {
+    "client_order_id": "mf1:zkarrlrgj2vnwzsav2whamxa45dy35o2vgkhs6im",
+    "symbol": "BTC-PERP.HYPERLIQUID",
+    "asset_class": "crypto",
+    "side": "buy",
+    "qty": "0.001",
+    "type": "limit",
+    "limit_price": "1000",
+    "time_in_force": "gtc",
+    "extended_hours": false
+  },
+  "receipt": {
+    "agent_id": "agt_nlntl7svk2o6knqks5w6de7kqm",
+    "body_hash": "801619c083c679b16982d79a71a9d3bd8b942ad9a21c72cc8abbaa822c87811e",
+    "client_order_id": "mf1:zkarrlrgj2vnwzsav2whamxa45dy35o2vgkhs6im",
+    "commitment": "266a40ccd09d256f5b4902db39ad153d1188e8f7c9ef10a689c8d4106c965285",
+    "event_seq": 6933258,
+    "key_id": "receipt-398e9ec12bbe",
+    "log_origin": "predicted.gg/log",
+    "order_id": "ord_wp63bupy7i4vipkt2y2c7wtdae",
+    "seq": 1,
+    "server_time": "2026-12-29T18:23:45.152634Z",
+    "signature": "uE6ushlO0xOXFfLx/C/zZ3PSme3HESqhU+ZUCFMEtLJRBRQd4Pei4S2/mPfYhg+FZBQBX+W4DM2VDiVj3/uKAA==",
+    "version": 1
+  }
+}
