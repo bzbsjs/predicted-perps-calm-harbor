@@ -15,6 +15,15 @@ flat well before the deadline. The design target is the race's
 MPPM(gamma = 10) score: steady, risk-adjusted daily returns rather than
 one big swing.
 
+## Risk limits
+
+Gross exposure is capped near 24% of equity (about 0.24x leverage) and
+halves on the last day. A UTC day that reaches -0.70% or +1.10% flattens
+the book and sits out the rest of that scoring split, and a -1.0%
+trailing stop from the equity peak does the same. The book is flat from
+2027-01-02 22:30 UTC, well before the 23:48 UTC deadline, so the final
+score never depends on a last-minute swing or a liquidation check.
+
 ## Run it
 
 ```sh
